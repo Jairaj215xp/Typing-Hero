@@ -1,0 +1,2 @@
+WPM: 8.00  Accuracy: 30.77%  Time: 6.00 sec
+WPM: 26.40  Accuracy: 100.00%  Time: 5.00 sec
